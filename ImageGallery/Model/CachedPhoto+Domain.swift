@@ -1,6 +1,6 @@
 //
-//  CashedPhoto_Identifiable.swift
-//  async_await
+//  CachedPhoto+Domain.swift
+//  ImageGallery
 //
 //  Created by Alex on 13.01.26.
 //

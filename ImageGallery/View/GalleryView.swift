@@ -1,6 +1,6 @@
 //
-//  Async_await_with_URLSession.swift
-//  async_await
+//  GalleryView.swift
+//  ImageGallery
 //
 //  Created by Alex on 17.12.25.
 //
@@ -8,10 +8,10 @@
 
 import SwiftUI
 
-struct ContentView: View {
+struct GalleryView: View {
     
     @StateObject private var viewModel = GalleryViewModel(
-        loader: ImageLoader_Model(),
+        loader: ImageLoader(),
         cache: CoreDataImageCache(context: CoreDataStack.shared.context),
         maxItems: 100
     )
@@ -46,5 +46,5 @@ struct ContentView: View {
 
 
 #Preview {
-    ContentView()
+    GalleryView()
 }

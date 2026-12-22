@@ -1,6 +1,6 @@
 //
-//  AsyncImgView.swift
-//  async_await
+//  PhotoCellView.swift
+//  ImageGallery
 //
 //  Created by Alex on 22.12.25.
 //

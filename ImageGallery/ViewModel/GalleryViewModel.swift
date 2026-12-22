@@ -1,6 +1,6 @@
 //
-//  ImageViewModel.swift
-//  async_await
+//  GalleryViewModel.swift
+//  ImageGallery
 //
 //  Created by Alex on 22.12.25.
 //
@@ -13,11 +13,11 @@ final class GalleryViewModel: ObservableObject {
     
     @Published var items: [Photo] = []
     
-    private let loader: ImageLoader_Model
+    private let loader: ImageLoader
     private let cache: ImageCacheProtocol
     private let maxItems: Int
     
-    init(loader: ImageLoader_Model, cache: ImageCacheProtocol, maxItems: Int) {
+    init(loader: ImageLoader, cache: ImageCacheProtocol, maxItems: Int) {
         self.loader = loader
         self.cache = cache
         self.maxItems = maxItems
