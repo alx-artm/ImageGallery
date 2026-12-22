@@ -1,6 +1,6 @@
 //
 //  Photo.swift
-//  async_await
+//  ImageGallery
 //
 //  Created by Alex on 14.01.26.
 //

@@ -1,6 +1,6 @@
 //
 //  CoreDataStack.swift
-//  async_await
+//  ImageGallery
 //
 //  Created by Alex on 8.01.26.
 //
